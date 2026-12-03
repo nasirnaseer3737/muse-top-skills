@@ -1,0 +1,52 @@
+# Muse Top Skills
+
+Design skills for AI agents, built from studying the best websites on the
+internet — one skill at a time, in the open **Agent Skills** standard
+(`SKILL.md` + frontmatter). The same skill folder works in Google
+AntiGravity, Claude Code, Cursor, Codex and other agents that read the
+standard.
+
+Both design skills are grounded in a full live study of awwwards.com
+templates on 2026-12-02 — all 24 categories on
+`awwwards.com/websites/templates/`, 11 platforms and 593 products on
+`market/category/digital-product` (Agency, Portfolio, E-commerce,
+SaaS/AI, Architecture/Real Estate, Local Service, Film/Photo, Resume,
+Dashboard, Editorial, Business, Food, Fashion, Music, Sports, Events,
+Education, Technology, Health, Multipurpose) plus 2026 SOTD winners. See
+`skills/claude-design/references/awwwards-templates.md` (21 sections)
+for the catalogue.
+
+## Skills
+
+| Skill | What it does | Status |
+| --- | --- | --- |
+| [antigravity-design](skills/antigravity-design) | Designs modern, high-converting websites and landing pages — layout, typography, colour, spacing, motion, responsive + accessibility checks (AntiGravity workflow: artifacts + browser preview) | ✅ 2026-12-02, v2.0.0 — Awwwards templates study added |
+| [claude-design](skills/claude-design) | Same Awwwards-template design system, with a Claude Code workflow (edit real project files, verify in the browser) | ✅ 2026-12-02 |
+| Cursor design skill | _next — 2026-12-04_ | ⏳ |
+
+## Install
+
+Pick the folder for your tool and copy the skill folder there (or use
+`npx skills add nasirnaseer3737/muse-top-skills -a <agent>`).
+
+| Tool | Workspace scope | Global scope |
+| --- | --- | --- |
+| AntiGravity | `<workspace>/.agents/skills/` | `~/.gemini/antigravity/skills/` (or `~/.gemini/config/skills/`) |
+| Claude Code | `<project>/.claude/skills/` | `~/.claude/skills/` |
+| Cursor | `<project>/.cursor/skills/` (or `.agents/skills/`) | `~/.cursor/skills/` (or `~/.agents/skills/`) |
+
+The agent picks the skill up by its `description` — no manual trigger
+needed. Ask it to design a website and the skill loads on its own.
+
+## How skills are built
+
+1. Study the best sites in the niche (Awwwards winners first, then the
+   niche's best commercial sites).
+2. Distil what actually works into steps, numbers and checklists — not
+   vague advice.
+3. Ship the skill with its references and any helper scripts, and verify
+   the files are clean plain text on GitHub.
+
+## Licence
+
+MIT — use them, fork them, improve them.
