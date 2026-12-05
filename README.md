@@ -23,7 +23,8 @@ for the catalogue.
 | [antigravity-design](skills/antigravity-design) | Designs modern, high-converting websites and landing pages — layout, typography, colour, spacing, motion, responsive + accessibility checks (AntiGravity workflow: artifacts + browser preview) | ✅ 2026-12-02, v2.0.0 — Awwwards templates study added |
 | [claude-design](skills/claude-design) | Same Awwwards-template design system, with a Claude Code workflow (edit real project files, verify in the browser) | ✅ 2026-12-02 |
 | [cursor-design](skills/cursor-design) | Same Awwwards-template design system, with a Cursor workflow (design rules in `.cursor/rules`, Agent mode in real files, Cmd+K inline edits, visual check in the built-in browser) | ✅ 2026-12-04 |
-| Figma-style design skill | _next — 2026-12-05_ | ⏳ |
+| [figma-design](skills/figma-design) | Same Awwwards-template design system, with a Figma workflow (variables as design tokens, components with properties, auto layout, prototyping, Dev Mode handoff) | ✅ 2026-12-05 |
+| Framer-style design skill | _next — 2026-12-06_ | ⏳ |
 
 ## Install
 
