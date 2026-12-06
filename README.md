@@ -6,7 +6,7 @@ internet — one skill at a time, in the open **Agent Skills** standard
 AntiGravity, Claude Code, Cursor, Codex and other agents that read the
 standard.
 
-Both design skills are grounded in a full live study of awwwards.com
+All design skills are grounded in a full live study of awwwards.com
 templates on 2026-12-02 — all 24 categories on
 `awwwards.com/websites/templates/`, 11 platforms and 593 products on
 `market/category/digital-product` (Agency, Portfolio, E-commerce,
@@ -24,7 +24,8 @@ for the catalogue.
 | [claude-design](skills/claude-design) | Same Awwwards-template design system, with a Claude Code workflow (edit real project files, verify in the browser) | ✅ 2026-12-02 |
 | [cursor-design](skills/cursor-design) | Same Awwwards-template design system, with a Cursor workflow (design rules in `.cursor/rules`, Agent mode in real files, Cmd+K inline edits, visual check in the built-in browser) | ✅ 2026-12-04 |
 | [figma-design](skills/figma-design) | Same Awwwards-template design system, with a Figma workflow (variables as design tokens, components with properties, auto layout, prototyping, Dev Mode handoff) | ✅ 2026-12-05 |
-| Framer-style design skill | _next — 2026-12-06_ | ⏳ |
+| [framer-design](skills/framer-design) | Same Awwwards-template design system, with a Framer workflow (design agent + canvas refine, stacks and grids, components with variants, minimum-width breakpoints, appear effects, CMS collections, one-click publish) | ✅ 2026-12-06 |
+| Webflow-style design skill | _next — 2026-12-07_ | ⏳ |
 
 ## Install
 
