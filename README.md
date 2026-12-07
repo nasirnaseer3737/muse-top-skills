@@ -25,7 +25,8 @@ for the catalogue.
 | [cursor-design](skills/cursor-design) | Same Awwwards-template design system, with a Cursor workflow (design rules in `.cursor/rules`, Agent mode in real files, Cmd+K inline edits, visual check in the built-in browser) | ✅ 2026-12-04 |
 | [figma-design](skills/figma-design) | Same Awwwards-template design system, with a Figma workflow (variables as design tokens, components with properties, auto layout, prototyping, Dev Mode handoff) | ✅ 2026-12-05 |
 | [framer-design](skills/framer-design) | Same Awwwards-template design system, with a Framer workflow (design agent + canvas refine, stacks and grids, components with variants, minimum-width breakpoints, appear effects, CMS collections, one-click publish) | ✅ 2026-12-06 |
-| Webflow-style design skill | _next — 2026-12-07_ | ⏳ |
+| [webflow-design](skills/webflow-design) | Same Awwwards-template design system, with a Webflow workflow (visual CSS: classes and combo classes, flexbox and grid, desktop-first breakpoint cascade, components with properties and slots, CMS collections, GSAP-powered interactions, Webflow AI, page branching and publish) | ✅ 2026-12-07 |
+| VS Code-style design skill | _next — 2026-12-08_ | ⏳ |
 
 ## Install
 
