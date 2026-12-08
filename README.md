@@ -27,6 +27,8 @@ for the catalogue.
 | [framer-design](skills/framer-design) | Same Awwwards-template design system, with a Framer workflow (design agent + canvas refine, stacks and grids, components with variants, minimum-width breakpoints, appear effects, CMS collections, one-click publish) | ✅ 2026-12-06 |
 | [webflow-design](skills/webflow-design) | Same Awwwards-template design system, with a Webflow workflow (visual CSS: classes and combo classes, flexbox and grid, desktop-first breakpoint cascade, components with properties and slots, CMS collections, GSAP-powered interactions, Webflow AI, page branching and publish) | ✅ 2026-12-07 |
 | VS Code-style design skill | _next — 2026-12-08_ | ⏳ |
+| [vscode-design](skills/vscode-design) | Same Awwwards-template design system, with a VS Code workflow (Copilot Agent mode editing real HTML/CSS/JS files, Agent Skills in `.github/skills`, custom instructions and reusable prompts, model and harness choice, Live Preview, workspace settings and tasks) | ✅ 2026-12-08 |
+| Gemini CLI-style design skill | _next — 2026-12-09_ | ⏳ |
 
 ## Install
 
