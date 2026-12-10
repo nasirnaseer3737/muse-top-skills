@@ -29,7 +29,8 @@ for the catalogue.
 | VS Code-style design skill | _next — 2026-12-08_ | ⏳ |
 | [vscode-design](skills/vscode-design) | Same Awwwards-template design system, with a VS Code workflow (Copilot Agent mode editing real HTML/CSS/JS files, Agent Skills in `.github/skills`, custom instructions and reusable prompts, model and harness choice, Live Preview, workspace settings and tasks) | ✅ 2026-12-08 |
 | [gemini-design](skills/gemini-design) | Same Awwwards-template design system, with a Gemini CLI workflow (open-source terminal agent: GEMINI.md project memory, Agent Skills in `.gemini/skills`, custom `.toml` commands, subagents, MCP servers, headless `-p` scripting, checkpointing and sandboxing — Code Assist Standard/Enterprise; free/Pro/Ultra users moved to Antigravity CLI, June 2026) | ✅ 2026-12-09 |
-| Codex-style design skill | _next — 2026-12-10_ | ⏳ |
+| [codex-design](skills/codex-design) | Same Awwwards-template design system, with a Codex workflow (OpenAI's terminal agent: AGENTS.md project memory, skills in .agents/skills, $codex-design invocation, sandbox and approval modes, codex exec headless runs, MCP servers in config.toml, /review and /init, agents/openai.yaml) | ✅ 2026-12-10 |
+| Windsurf-style design skill | _next — 2026-12-11_ | ⏳ |
 
 ## Install
 

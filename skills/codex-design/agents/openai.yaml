@@ -1,0 +1,7 @@
+interface:
+  display_name: "Codex Design"
+  short_description: "Design Awwwards-level websites in Codex CLI — layout, type, colour, motion and responsive checks, from the terminal."
+  brand_color: "#10A37F"
+  default_prompt: "Design a website the way Awwwards winners do it, following the codex-design skill."
+policy:
+  allow_implicit_invocation: true
