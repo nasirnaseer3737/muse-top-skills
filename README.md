@@ -30,7 +30,8 @@ for the catalogue.
 | [vscode-design](skills/vscode-design) | Same Awwwards-template design system, with a VS Code workflow (Copilot Agent mode editing real HTML/CSS/JS files, Agent Skills in `.github/skills`, custom instructions and reusable prompts, model and harness choice, Live Preview, workspace settings and tasks) | ✅ 2026-12-08 |
 | [gemini-design](skills/gemini-design) | Same Awwwards-template design system, with a Gemini CLI workflow (open-source terminal agent: GEMINI.md project memory, Agent Skills in `.gemini/skills`, custom `.toml` commands, subagents, MCP servers, headless `-p` scripting, checkpointing and sandboxing — Code Assist Standard/Enterprise; free/Pro/Ultra users moved to Antigravity CLI, June 2026) | ✅ 2026-12-09 |
 | [codex-design](skills/codex-design) | Same Awwwards-template design system, with a Codex workflow (OpenAI's terminal agent: AGENTS.md project memory, skills in .agents/skills, $codex-design invocation, sandbox and approval modes, codex exec headless runs, MCP servers in config.toml, /review and /init, agents/openai.yaml) | ✅ 2026-12-10 |
-| Windsurf-style design skill | _next — 2026-12-11_ | ⏳ |
+| [windsurf-design](skills/windsurf-design) | Same Awwwards-template design system, with a Windsurf / Devin Desktop workflow (Windsurf renamed Devin Desktop June 2026, Cascade removed Sept 2026 — Devin Local agent in Normal/Plan/Ask modes, AGENTS.md + .devin/rules, skills in .devin/skills or .agents/skills with legacy .windsurf paths still read, Tab autocomplete, MCP in .devin/mcp_config.json, worktrees for parallel design passes, Cascade migration) | ✅ 2026-12-11 |
+| Zed-style design skill | _next — 2026-12-12_ | ⏳ |
 
 ## Install
 
@@ -42,6 +43,8 @@ Pick the folder for your tool and copy the skill folder there (or use
 | AntiGravity | `<workspace>/.agents/skills/` | `~/.gemini/antigravity/skills/` (or `~/.gemini/config/skills/`) |
 | Claude Code | `<project>/.claude/skills/` | `~/.claude/skills/` |
 | Cursor | `<project>/.cursor/skills/` (or `.agents/skills/`) | `~/.cursor/skills/` (or `~/.agents/skills/`) |
+| Devin Desktop (Windsurf) | `<project>/.devin/skills/` (or `.agents/skills/`, legacy `.windsurf/skills/`) | `~/.config/devin/skills/` (or `~/.agents/skills/`) |
+| Codex | `<project>/.agents/skills/` | `~/.agents/skills/` |
 
 The agent picks the skill up by its `description` — no manual trigger
 needed. Ask it to design a website and the skill loads on its own.
