@@ -33,7 +33,8 @@ for the catalogue.
 | [windsurf-design](skills/windsurf-design) | Same Awwwards-template design system, with a Windsurf / Devin Desktop workflow (Windsurf renamed Devin Desktop June 2026, Cascade removed Sept 2026 — Devin Local agent in Normal/Plan/Ask modes, AGENTS.md + .devin/rules, skills in .devin/skills or .agents/skills with legacy .windsurf paths still read, Tab autocomplete, MCP in .devin/mcp_config.json, worktrees for parallel design passes, Cascade migration) | ✅ 2026-12-11 |
 | [zed-design](skills/zed-design) | Same Awwwards-template design system, with a Zed workflow (Agent Panel threads with @-context, Write/Ask/Minimal profiles, AGENTS.md instructions with first-match precedence, skills in .agents/skills since v1.4 replaced the Rules Library, MCP context servers, External Agents such as Claude and Codex over ACP, Inline Assistant, Edit Prediction) | ✅ 2026-12-12 |
 | [jetbrains-design](skills/jetbrains-design) | Same Awwwards-template design system, with a JetBrains workflow (Junie agent in JetBrains Air inside WebStorm/PhpStorm/IntelliJ IDEA and Junie CLI — standalone Junie plugin retired Dec 2026, guidelines in .junie/AGENTS.md or root AGENTS.md, skills in .junie/skills or .agents/skills, Ask/Code/Plan modes, Action Allowlist instead of Brave mode, MCP in .junie/mcp/mcp.json, AI Assistant for in-editor help) | ✅ 2026-12-13 |
-| OpenCode-style design skill | _next — 2026-12-14_ | ⏳ |
+| [opencode-design](skills/opencode-design) | Same Awwwards-template design system, with an OpenCode workflow (open-source terminal/desktop/web agent, OpenCode 2 current with V1 still documented — Build and Plan agents switched with Tab, AGENTS.md with CLAUDE.md fallback, skills in .opencode/skills plus .claude/skills and .agents/skills compatibility, opencode.json permissions in V1 and V2 formats, custom agents and commands in .opencode/, MCP servers, JS/TS plugins, opencode run headless) | ✅ 2026-12-14 |
+| Aider-style design skill | _next — 2026-12-15_ | ⏳ |
 
 ## Install
 
@@ -49,6 +50,7 @@ Pick the folder for your tool and copy the skill folder there (or use
 | Codex | `<project>/.agents/skills/` | `~/.agents/skills/` |
 | Zed | `<project>/.agents/skills/` | `~/.agents/skills/` |
 | JetBrains (Junie in Air / Junie CLI) | `<project>/.junie/skills/` (or `.agents/skills/`) | `~/.junie/skills/` (or `~/.agents/skills/`) |
+| OpenCode | `<project>/.opencode/skills/` (or `.agents/skills/`, `.claude/skills/`) | `~/.config/opencode/skills/` (or `~/.agents/skills/`, `~/.claude/skills/`) |
 
 The agent picks the skill up by its `description` — no manual trigger
 needed. Ask it to design a website and the skill loads on its own.
