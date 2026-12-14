@@ -32,7 +32,8 @@ for the catalogue.
 | [codex-design](skills/codex-design) | Same Awwwards-template design system, with a Codex workflow (OpenAI's terminal agent: AGENTS.md project memory, skills in .agents/skills, $codex-design invocation, sandbox and approval modes, codex exec headless runs, MCP servers in config.toml, /review and /init, agents/openai.yaml) | ✅ 2026-12-10 |
 | [windsurf-design](skills/windsurf-design) | Same Awwwards-template design system, with a Windsurf / Devin Desktop workflow (Windsurf renamed Devin Desktop June 2026, Cascade removed Sept 2026 — Devin Local agent in Normal/Plan/Ask modes, AGENTS.md + .devin/rules, skills in .devin/skills or .agents/skills with legacy .windsurf paths still read, Tab autocomplete, MCP in .devin/mcp_config.json, worktrees for parallel design passes, Cascade migration) | ✅ 2026-12-11 |
 | [zed-design](skills/zed-design) | Same Awwwards-template design system, with a Zed workflow (Agent Panel threads with @-context, Write/Ask/Minimal profiles, AGENTS.md instructions with first-match precedence, skills in .agents/skills since v1.4 replaced the Rules Library, MCP context servers, External Agents such as Claude and Codex over ACP, Inline Assistant, Edit Prediction) | ✅ 2026-12-12 |
-| JetBrains-style design skill | _next — 2026-12-13_ | ⏳ |
+| [jetbrains-design](skills/jetbrains-design) | Same Awwwards-template design system, with a JetBrains workflow (Junie agent in JetBrains Air inside WebStorm/PhpStorm/IntelliJ IDEA and Junie CLI — standalone Junie plugin retired Dec 2026, guidelines in .junie/AGENTS.md or root AGENTS.md, skills in .junie/skills or .agents/skills, Ask/Code/Plan modes, Action Allowlist instead of Brave mode, MCP in .junie/mcp/mcp.json, AI Assistant for in-editor help) | ✅ 2026-12-13 |
+| OpenCode-style design skill | _next — 2026-12-14_ | ⏳ |
 
 ## Install
 
@@ -47,6 +48,7 @@ Pick the folder for your tool and copy the skill folder there (or use
 | Devin Desktop (Windsurf) | `<project>/.devin/skills/` (or `.agents/skills/`, legacy `.windsurf/skills/`) | `~/.config/devin/skills/` (or `~/.agents/skills/`) |
 | Codex | `<project>/.agents/skills/` | `~/.agents/skills/` |
 | Zed | `<project>/.agents/skills/` | `~/.agents/skills/` |
+| JetBrains (Junie in Air / Junie CLI) | `<project>/.junie/skills/` (or `.agents/skills/`) | `~/.junie/skills/` (or `~/.agents/skills/`) |
 
 The agent picks the skill up by its `description` — no manual trigger
 needed. Ask it to design a website and the skill loads on its own.
