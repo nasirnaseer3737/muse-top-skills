@@ -34,7 +34,8 @@ for the catalogue.
 | [zed-design](skills/zed-design) | Same Awwwards-template design system, with a Zed workflow (Agent Panel threads with @-context, Write/Ask/Minimal profiles, AGENTS.md instructions with first-match precedence, skills in .agents/skills since v1.4 replaced the Rules Library, MCP context servers, External Agents such as Claude and Codex over ACP, Inline Assistant, Edit Prediction) | ✅ 2026-12-12 |
 | [jetbrains-design](skills/jetbrains-design) | Same Awwwards-template design system, with a JetBrains workflow (Junie agent in JetBrains Air inside WebStorm/PhpStorm/IntelliJ IDEA and Junie CLI — standalone Junie plugin retired Dec 2026, guidelines in .junie/AGENTS.md or root AGENTS.md, skills in .junie/skills or .agents/skills, Ask/Code/Plan modes, Action Allowlist instead of Brave mode, MCP in .junie/mcp/mcp.json, AI Assistant for in-editor help) | ✅ 2026-12-13 |
 | [opencode-design](skills/opencode-design) | Same Awwwards-template design system, with an OpenCode workflow (open-source terminal/desktop/web agent, OpenCode 2 current with V1 still documented — Build and Plan agents switched with Tab, AGENTS.md with CLAUDE.md fallback, skills in .opencode/skills plus .claude/skills and .agents/skills compatibility, opencode.json permissions in V1 and V2 formats, custom agents and commands in .opencode/, MCP servers, JS/TS plugins, opencode run headless) | ✅ 2026-12-14 |
-| Aider-style design skill | _next — 2026-12-15_ | ⏳ |
+| [aider-design](skills/aider-design) | Same Awwwards-template design system, with an Aider workflow (open-source terminal pair programmer with no native Agent Skills, AGENTS.md or MCP — this SKILL.md loads read-only via --read or read: in .aider.conf.yml beside CONVENTIONS.md; code/ask/architect/help chat modes, explicit /add and /read-only file scoping over a tree-sitter repo map, auto-commits with /diff and /undo, edit formats, lint/test loops, watch-files AI comments, images, /web and voice) | ✅ 2026-12-15 |
+| Cline-style design skill | _next — 2026-12-16_ | ⏳ |
 
 ## Install
 
@@ -51,6 +52,7 @@ Pick the folder for your tool and copy the skill folder there (or use
 | Zed | `<project>/.agents/skills/` | `~/.agents/skills/` |
 | JetBrains (Junie in Air / Junie CLI) | `<project>/.junie/skills/` (or `.agents/skills/`) | `~/.junie/skills/` (or `~/.agents/skills/`) |
 | OpenCode | `<project>/.opencode/skills/` (or `.agents/skills/`, `.claude/skills/`) | `~/.config/opencode/skills/` (or `~/.agents/skills/`, `~/.claude/skills/`) |
+| Aider | no skills folder — load read-only: `aider --read path/to/aider-design/SKILL.md` | or list it under `read:` in `.aider.conf.yml` (repo root or home) |
 
 The agent picks the skill up by its `description` — no manual trigger
 needed. Ask it to design a website and the skill loads on its own.
