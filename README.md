@@ -37,7 +37,8 @@ for the catalogue.
 | [aider-design](skills/aider-design) | Same Awwwards-template design system, with an Aider workflow (open-source terminal pair programmer with no native Agent Skills, AGENTS.md or MCP — this SKILL.md loads read-only via --read or read: in .aider.conf.yml beside CONVENTIONS.md; code/ask/architect/help chat modes, explicit /add and /read-only file scoping over a tree-sitter repo map, auto-commits with /diff and /undo, edit formats, lint/test loops, watch-files AI comments, images, /web and voice) | ✅ 2026-12-15 |
 | [cline-design](skills/cline-design) | Same Awwwards-template design system, with a Cline workflow (open-source agent in VS Code/JetBrains/CLI/desktop — Plan mode to agree the design, Act mode to build it, per-step approval with auto-approve categories and YOLO warnings, shadow-git checkpoints with Compare/Restore, skills in .cline/skills, always-on rules in .clinerules, workflows, @-mentions, MCP servers, Memory Bank) | ✅ 2026-12-16 |
 | [roo-code-design](skills/roo-code-design) | Same Awwwards-template design system, with a Roo Code workflow (modes as permission sets — Architect plans in Markdown only, Code builds, Ask reviews read-only, Debug traces, Orchestrator delegates; custom design mode in .roomodes with file-regex edit limits, rules in .roo/rules and .roo/rules-{slug}, skills in .roo/skills, auto-approve categories with command allow/deny lists, shadow-git checkpoints, .rooignore, MCP in .roo/mcp.json — Roo Code shut down 2026-05-15 at v3.54.0, so the skill serves frozen installs and the Zoo Code fork, with Kilo Code and Cline migration paths) | ✅ 2026-12-17 |
-| Kilo Code-style design skill | _next — 2026-12-18_ | ⏳ |
+| [kilo-code-design](skills/kilo-code-design) | Same Awwwards-template design system, with a Kilo Code workflow (MIT agent for VS Code/JetBrains/CLI on an OpenCode-fork core — legacy Roo-derived extension end-of-life 2026-07-31; agents not modes: Plan writes only .kilo/plans, Code builds, Ask read-only, Debug traces, Orchestrator deprecated for task subagents; custom design agent in .kilo/agents, rules via instructions in kilo.jsonc + AGENTS.md, skills in .kilo/skills, per-tool allow/ask/deny permissions with permissive defaults, doom-loop guard, snapshots, Agent Manager worktrees, MCP under the mcp key in kilo.jsonc, 500+ models or BYOK) | ✅ 2026-12-18 |
+| Continue-style design skill | _next — 2026-12-19_ | ⏳ |
 
 ## Install
 
@@ -56,6 +57,7 @@ Pick the folder for your tool and copy the skill folder there (or use
 | OpenCode | `<project>/.opencode/skills/` (or `.agents/skills/`, `.claude/skills/`) | `~/.config/opencode/skills/` (or `~/.agents/skills/`, `~/.claude/skills/`) |
 | Cline | `<project>/.cline/skills/` (or `.clinerules/skills/`, `.claude/skills/`) | `~/.cline/skills/` |
 | Roo Code / Zoo Code | `<project>/.roo/skills/` (or `.agents/skills/`) | `~/.roo/skills/` (or `~/.agents/skills/`) |
+| Kilo Code | `<project>/.kilo/skills/` (or `.agents/skills/`) | `~/.kilo/skills/` (or `~/.agents/skills/`) |
 | Aider | no skills folder — load read-only: `aider --read path/to/aider-design/SKILL.md` | or list it under `read:` in `.aider.conf.yml` (repo root or home) |
 
 The agent picks the skill up by its `description` — no manual trigger
