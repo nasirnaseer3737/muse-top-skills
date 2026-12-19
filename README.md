@@ -38,7 +38,8 @@ for the catalogue.
 | [cline-design](skills/cline-design) | Same Awwwards-template design system, with a Cline workflow (open-source agent in VS Code/JetBrains/CLI/desktop — Plan mode to agree the design, Act mode to build it, per-step approval with auto-approve categories and YOLO warnings, shadow-git checkpoints with Compare/Restore, skills in .cline/skills, always-on rules in .clinerules, workflows, @-mentions, MCP servers, Memory Bank) | ✅ 2026-12-16 |
 | [roo-code-design](skills/roo-code-design) | Same Awwwards-template design system, with a Roo Code workflow (modes as permission sets — Architect plans in Markdown only, Code builds, Ask reviews read-only, Debug traces, Orchestrator delegates; custom design mode in .roomodes with file-regex edit limits, rules in .roo/rules and .roo/rules-{slug}, skills in .roo/skills, auto-approve categories with command allow/deny lists, shadow-git checkpoints, .rooignore, MCP in .roo/mcp.json — Roo Code shut down 2026-05-15 at v3.54.0, so the skill serves frozen installs and the Zoo Code fork, with Kilo Code and Cline migration paths) | ✅ 2026-12-17 |
 | [kilo-code-design](skills/kilo-code-design) | Same Awwwards-template design system, with a Kilo Code workflow (MIT agent for VS Code/JetBrains/CLI on an OpenCode-fork core — legacy Roo-derived extension end-of-life 2026-07-31; agents not modes: Plan writes only .kilo/plans, Code builds, Ask read-only, Debug traces, Orchestrator deprecated for task subagents; custom design agent in .kilo/agents, rules via instructions in kilo.jsonc + AGENTS.md, skills in .kilo/skills, per-tool allow/ask/deny permissions with permissive defaults, doom-loop guard, snapshots, Agent Manager worktrees, MCP under the mcp key in kilo.jsonc, 500+ models or BYOK) | ✅ 2026-12-18 |
-| Continue-style design skill | _next — 2026-12-19_ | ⏳ |
+| [continue-design](skills/continue-design) | Same Awwwards-template design system, with a Continue workflow (Apache-2.0 assistant for VS Code/JetBrains/cn CLI — acquired by Cursor June 2026, final 2.0.0/CLI 1.5.47, repo read-only, Hub gone so local config.yaml with your own keys only; no native SKILL.md discovery, so the skill loads as a glob-scoped .continue/rules file, a prompt, or cn --rule; Chat no tools / Plan read-only / Agent per-tool permission, models split by role, rules with globs/alwaysApply, AGENTS.md always-on, context providers, MCP in .continue/mcpServers, allow/ask/exclude tool policies with the headless Bash trap, cn check agents in .continue/agents) | ✅ 2026-12-19 |
+| Amp-style design skill | _next — 2026-12-20_ | ⏳ |
 
 ## Install
 
@@ -59,6 +60,7 @@ Pick the folder for your tool and copy the skill folder there (or use
 | Roo Code / Zoo Code | `<project>/.roo/skills/` (or `.agents/skills/`) | `~/.roo/skills/` (or `~/.agents/skills/`) |
 | Kilo Code | `<project>/.kilo/skills/` (or `.agents/skills/`) | `~/.kilo/skills/` (or `~/.agents/skills/`) |
 | Aider | no skills folder — load read-only: `aider --read path/to/aider-design/SKILL.md` | or list it under `read:` in `.aider.conf.yml` (repo root or home) |
+| Continue | no native skills folder — copy the skill body into `.continue/rules/` as a glob-scoped rule, or `cn --rule path/to/continue-design/SKILL.md` | rules/prompts in `~/.continue/config.yaml` |
 
 The agent picks the skill up by its `description` — no manual trigger
 needed. Ask it to design a website and the skill loads on its own.
