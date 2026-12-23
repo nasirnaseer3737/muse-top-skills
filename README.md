@@ -42,7 +42,8 @@ for the catalogue.
 | [amp-design](skills/amp-design) | Same Awwwards-template design system, with an Amp workflow (hosted agent from ampcode.com, spun out of Sourcegraph Dec 2025 — shareable threads with URLs, model selector with Staff Pick replacing the Dial and smart/rush/deep modes, AGENTS.md always-on with subtree files and glob-scoped mentions, native skills in .agents/skills with eleven-source precedence where global folders beat the project, hosted personal/workspace skill repositories, user vs workspace settings with sensitive keys ignored in workspace files, tools run without asking so bounds come from amp.tools.disable, amp.mcpPermissions and tool.call policy plugins, MCP bundled in skills with tools hidden until load, orbs and runners, execute mode amp -x / amp -ox) | ✅ 2026-12-20 |
 | [goose-design](skills/goose-design) | Same Awwwards-template design system, with a goose workflow (open-source local agent founded by Block, donated to the Agentic AI Foundation April 2026 — desktop/CLI/API, any provider or local model plus ACP subscription wrapping, AGENTS.md + .goosehints context files, native skills in .agents/skills with .goose/.claude backward compatibility, MCP extensions in config.yaml, four permission modes with autonomous as default and subagents gated to it, YAML recipes to run/share/schedule, headless goose run, goose review with .agents/checks) | ✅ 2026-12-21 |
 | [kiro-design](skills/kiro-design) | Same Awwwards-template design system, with a Kiro workflow (AWS spec-driven IDE/CLI/web on one ACP harness — requirements/design/tasks specs in .kiro/specs with EARS criteria, Requirements-First/Design-First/bugfix/Quick Spec, steering in .kiro/steering with always/fileMatch/manual/auto inclusion + AGENTS.md, hooks in .kiro/hooks on file/tool/spec-task events, skills in .kiro/skills, powers bundling skills + MCP, MCP in .kiro/settings/mcp.json, Supervised vs Autopilot, checkpoints covering agent file-tool edits only, custom agents, capability permissions deny > ask > allow) | ✅ 2026-12-22 |
-| Trae-style design skill | _next — 2026-12-23_ | ⏳ |
+| [trae-design](skills/trae-design) | Same Awwwards-template design system, with a TRAE workflow (ByteDance agent-first app merged from TraeWork + TraeCode Oct 2026 — Agent window for parallel/cloud tasks, IDE window with IDE mode and SOLO mode, built-in Agent plus custom agents, rules in .trae/rules with AGENTS.md opt-in and CLAUDE.md compatibility, skills in .trae/skills, MCP in .trae/mcp.json, CUE completion, sandbox + permission approval presets, opt-in Privacy mode, dollar usage balance with no built-in Claude model) | ✅ 2026-12-23 |
+| Augment-style design skill | _next — 2026-12-24_ | ⏳ |
 
 ## Install
 
@@ -67,6 +68,7 @@ Pick the folder for your tool and copy the skill folder there (or use
 | Amp | `<project>/.agents/skills/` (or hosted workspace skills repository) | `~/.config/agents/skills/` (or `~/.agents/skills/`, hosted personal skills repository) |
 | goose | `<project>/.agents/skills/` (also `.goose/skills/`, `.claude/skills/`) | `~/.agents/skills/` (also `~/.claude/skills/`) |
 | Kiro | `<project>/.kiro/skills/` | `~/.kiro/skills/` |
+| TRAE | `<project>/.trae/skills/` | `~/.trae/skills/` |
 
 The agent picks the skill up by its `description` — no manual trigger
 needed. Ask it to design a website and the skill loads on its own.
