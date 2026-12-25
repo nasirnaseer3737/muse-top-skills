@@ -44,7 +44,8 @@ for the catalogue.
 | [kiro-design](skills/kiro-design) | Same Awwwards-template design system, with a Kiro workflow (AWS spec-driven IDE/CLI/web on one ACP harness — requirements/design/tasks specs in .kiro/specs with EARS criteria, Requirements-First/Design-First/bugfix/Quick Spec, steering in .kiro/steering with always/fileMatch/manual/auto inclusion + AGENTS.md, hooks in .kiro/hooks on file/tool/spec-task events, skills in .kiro/skills, powers bundling skills + MCP, MCP in .kiro/settings/mcp.json, Supervised vs Autopilot, checkpoints covering agent file-tool edits only, custom agents, capability permissions deny > ask > allow) | ✅ 2026-12-22 |
 | [trae-design](skills/trae-design) | Same Awwwards-template design system, with a TRAE workflow (ByteDance agent-first app merged from TraeWork + TraeCode Oct 2026 — Agent window for parallel/cloud tasks, IDE window with IDE mode and SOLO mode, built-in Agent plus custom agents, rules in .trae/rules with AGENTS.md opt-in and CLAUDE.md compatibility, skills in .trae/skills, MCP in .trae/mcp.json, CUE completion, sandbox + permission approval presets, opt-in Privacy mode, dollar usage balance with no built-in Claude model) | ✅ 2026-12-23 |
 | [augment-design](skills/augment-design) | Same Awwwards-template design system, with an Augment Code workflow (Context Engine cloud index respecting .gitignore/.augmentignore, VS Code/JetBrains Agent, Agent Auto and Chat modes with checkpoints, Auggie CLI 1.x with /skill:name invocation and skills precedence ~/.augment/skills over workspace, rules Always/Manual/Auto in .augment/rules with hierarchical AGENTS.md/CLAUDE.md and character budgets, toolPermissions most-restrictive-wins enforced by CLI and Cosmos not the IDE, hooks, subagents and custom agents, MCP both directions including auggie --mcp codebase-retrieval, Cosmos triggers, dollar usage with 40% service fee, Harness acquisition Oct 2026) | ✅ 2026-12-24 |
-| Tabnine-style design skill | _next — 2026-12-25_ | ⏳ |
+| [tabnine-design](skills/tabnine-design) | Same Awwwards-template design system, with a Tabnine workflow (enterprise Agent/Chat/completions in VS Code/JetBrains/Eclipse/Visual Studio, guidelines in .tabnine/guidelines with Admin Console override and Coaching Guidelines, skills in .tabnine/skills, IDE Agent ignoring AGENTS.md, MCP in .tabnine/mcp_servers.json under admin governance, Context Engine over connected repos, provenance/attribution checks, SaaS/VPC/on-prem/air-gapped deployment, no published price since Tricentis acquisition July 2026, legacy CLI deprecated after 2026-12-31 replaced by OpenCode-based distribution with provider locked to Tabnine) | ✅ 2026-12-25 |
+| Cody-style design skill | _next — 2026-12-26_ | ⏳ |
 
 ## Install
 
@@ -71,6 +72,7 @@ Pick the folder for your tool and copy the skill folder there (or use
 | Kiro | `<project>/.kiro/skills/` | `~/.kiro/skills/` |
 | TRAE | `<project>/.trae/skills/` | `~/.trae/skills/` |
 | Augment / Auggie | `<workspace>/.augment/skills/` (also `.claude/skills/`, `.agents/skills/`) | `~/.augment/skills/` (highest precedence) |
+| Tabnine | `<project>/.tabnine/skills/` (guidelines in `.tabnine/guidelines/`) | `~/.tabnine/skills/` (guidelines in `~/.tabnine/guidelines/`, Admin Console may override) |
 
 The agent picks the skill up by its `description` — no manual trigger
 needed. Ask it to design a website and the skill loads on its own.
