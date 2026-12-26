@@ -45,7 +45,8 @@ for the catalogue.
 | [trae-design](skills/trae-design) | Same Awwwards-template design system, with a TRAE workflow (ByteDance agent-first app merged from TraeWork + TraeCode Oct 2026 — Agent window for parallel/cloud tasks, IDE window with IDE mode and SOLO mode, built-in Agent plus custom agents, rules in .trae/rules with AGENTS.md opt-in and CLAUDE.md compatibility, skills in .trae/skills, MCP in .trae/mcp.json, CUE completion, sandbox + permission approval presets, opt-in Privacy mode, dollar usage balance with no built-in Claude model) | ✅ 2026-12-23 |
 | [augment-design](skills/augment-design) | Same Awwwards-template design system, with an Augment Code workflow (Context Engine cloud index respecting .gitignore/.augmentignore, VS Code/JetBrains Agent, Agent Auto and Chat modes with checkpoints, Auggie CLI 1.x with /skill:name invocation and skills precedence ~/.augment/skills over workspace, rules Always/Manual/Auto in .augment/rules with hierarchical AGENTS.md/CLAUDE.md and character budgets, toolPermissions most-restrictive-wins enforced by CLI and Cosmos not the IDE, hooks, subagents and custom agents, MCP both directions including auggie --mcp codebase-retrieval, Cosmos triggers, dollar usage with 40% service fee, Harness acquisition Oct 2026) | ✅ 2026-12-24 |
 | [tabnine-design](skills/tabnine-design) | Same Awwwards-template design system, with a Tabnine workflow (enterprise Agent/Chat/completions in VS Code/JetBrains/Eclipse/Visual Studio, guidelines in .tabnine/guidelines with Admin Console override and Coaching Guidelines, skills in .tabnine/skills, IDE Agent ignoring AGENTS.md, MCP in .tabnine/mcp_servers.json under admin governance, Context Engine over connected repos, provenance/attribution checks, SaaS/VPC/on-prem/air-gapped deployment, no published price since Tricentis acquisition July 2026, legacy CLI deprecated after 2026-12-31 replaced by OpenCode-based distribution with provider locked to Tabnine) | ✅ 2026-12-25 |
-| Cody-style design skill | _next — 2026-12-26_ | ⏳ |
+| [cody-design](skills/cody-design) | Same Awwwards-template design system, with a Sourcegraph Cody workflow (Enterprise-only, end of life 2027-01-31 — chat and Quick Edit/Chat Panel Edit in VS Code/JetBrains, @-mention and agentic context across repositories, Prompt Library prompts instead of native skills, local MCP tools via cody.mcpServers, context filters, BYOK model configuration, export and migration to Deep Search, the Sourcegraph MCP server or another agent) | ✅ 2026-12-26 |
+| Factory-style design skill | _next — 2026-12-27_ | ⏳ |
 
 ## Install
 
@@ -73,6 +74,7 @@ Pick the folder for your tool and copy the skill folder there (or use
 | TRAE | `<project>/.trae/skills/` | `~/.trae/skills/` |
 | Augment / Auggie | `<workspace>/.augment/skills/` (also `.claude/skills/`, `.agents/skills/`) | `~/.augment/skills/` (highest precedence) |
 | Tabnine | `<project>/.tabnine/skills/` (guidelines in `.tabnine/guidelines/`) | `~/.tabnine/skills/` (guidelines in `~/.tabnine/guidelines/`, Admin Console may override) |
+| Cody | no native skills folder — save the procedure as a Prompt Library prompt, or `@`-mention `SKILL.md` in chat | Prompt Library (instance-wide, export before 2027-01-31) |
 
 The agent picks the skill up by its `description` — no manual trigger
 needed. Ask it to design a website and the skill loads on its own.
